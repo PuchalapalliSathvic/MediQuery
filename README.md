@@ -165,6 +165,3 @@ MediQuery/
 
 This is a personal and educational RAG project, not a medical device, and it hasn't been clinically validated. Answers should never be treated as a substitute for advice from an actual healthcare professional.
 
-## License
-
-MIT
